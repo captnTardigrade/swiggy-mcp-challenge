@@ -1,0 +1,215 @@
+{
+  "partner_001": {
+    "restaurant": "Spice Kitchen",
+    "categories": [
+      {
+        "name": "Biryani",
+        "items": [
+          {"name": "Chicken Biryani", "price": 299, "description": "", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Mutton Biryani", "price": 399, "description": "", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Veg Biryani", "price": 199, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": true},
+          {"name": "Egg Biryani", "price": 249, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Starters",
+        "items": [
+          {"name": "Chicken 65", "price": 249, "description": "", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Paneer Tikka", "price": 229, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": true},
+          {"name": "Gobi Manchurian", "price": 179, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Breads",
+        "items": [
+          {"name": "Naan", "price": 49, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": true},
+          {"name": "Butter Naan", "price": 59, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": true},
+          {"name": "Roti", "price": 35, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Curries",
+        "items": [
+          {"name": "Butter Chicken", "price": 279, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": false},
+          {"name": "Dal Fry", "price": 159, "description": "", "has_photo": false, "is_bestseller": false, "is_veg": true}
+        ]
+      }
+    ]
+  },
+  "comp_001": {
+    "restaurant": "Meghana Foods",
+    "categories": [
+      {
+        "name": "Bestsellers",
+        "items": [
+          {"name": "Meghana Special Chicken Dum Biryani", "price": 269, "description": "Signature Hyderabadi-style dum biryani with tender chicken pieces, aromatic spices, and saffron rice. Served with raita and mirchi ka salan.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Andhra Chicken Meals", "price": 219, "description": "Full meals with spicy Andhra chicken curry, rice, sambar, rasam, curd, and 2 sides.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Boneless Chicken Biryani", "price": 289, "description": "All boneless chicken dum biryani for hassle-free eating.", "has_photo": true, "is_bestseller": true, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Biryani",
+        "items": [
+          {"name": "Chicken Dum Biryani", "price": 239, "description": "Slow-cooked Hyderabadi dum biryani with aromatic spices.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Mutton Dum Biryani", "price": 339, "description": "Premium mutton pieces in authentic Hyderabadi dum biryani.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Egg Biryani", "price": 199, "description": "Flavorful egg biryani with boiled eggs and fragrant rice.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Paneer Dum Biryani", "price": 219, "description": "Cottage cheese dum biryani with rich gravy and aromatic rice.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Mushroom Dum Biryani", "price": 209, "description": "Fresh mushrooms cooked dum-style with basmati rice.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Combo Meals",
+        "items": [
+          {"name": "Biryani + Starter Combo", "price": 349, "description": "Choice of any biryani + any starter at a combo price.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Family Feast (Serves 4)", "price": 899, "description": "2 biryanis + 2 starters + 4 naans + dal + raita.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Budget Lunch Box", "price": 149, "description": "Mini biryani + 1 starter + raita. Perfect for a quick lunch.", "has_photo": true, "is_bestseller": true, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Starters",
+        "items": [
+          {"name": "Apollo Fish Fry", "price": 269, "description": "Crispy fish fry with Andhra-style spice coating.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Chicken 65 (Bone-in)", "price": 229, "description": "Classic spicy Chicken 65 with curry leaves.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Boneless Chicken 65", "price": 249, "description": "All boneless version of our signature Chicken 65.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Paneer 65", "price": 219, "description": "Cottage cheese cubes in spicy 65 masala.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Chilli Chicken", "price": 239, "description": "Indo-Chinese style chilli chicken with bell peppers.", "has_photo": true, "is_bestseller": false, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Curries",
+        "items": [
+          {"name": "Andhra Chicken Curry", "price": 249, "description": "Spicy Andhra-style chicken curry with bold flavors.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Butter Chicken", "price": 259, "description": "Creamy tomato-based chicken curry.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Gongura Mutton", "price": 349, "description": "Mutton cooked with tangy gongura (sorrel leaves).", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Paneer Butter Masala", "price": 229, "description": "Rich and creamy paneer curry.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Dal Tadka", "price": 149, "description": "Yellow lentil dal with aromatic tempering.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Breads & Rice",
+        "items": [
+          {"name": "Butter Naan", "price": 49, "description": "Soft naan brushed with butter.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Garlic Naan", "price": 59, "description": "Naan topped with garlic and butter.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Steamed Rice", "price": 99, "description": "Plain steamed basmati rice.", "has_photo": false, "is_bestseller": false, "is_veg": true},
+          {"name": "Jeera Rice", "price": 129, "description": "Basmati rice tempered with cumin.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {"name": "Buttermilk", "price": 49, "description": "Refreshing spiced buttermilk.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Lassi (Sweet/Salt)", "price": 79, "description": "Thick yogurt-based drink.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Desserts",
+        "items": [
+          {"name": "Double Ka Meetha", "price": 99, "description": "Hyderabadi bread pudding dessert.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Gulab Jamun (2 pcs)", "price": 69, "description": "Soft milk-solid balls in sugar syrup.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      }
+    ]
+  },
+  "comp_004": {
+    "restaurant": "Ammi's Biryani",
+    "categories": [
+      {
+        "name": "Value Meals",
+        "items": [
+          {"name": "Mini Chicken Biryani", "price": 129, "description": "Small portion perfect for a quick meal.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Student Special Combo", "price": 149, "description": "Mini biryani + cold drink + papad.", "has_photo": true, "is_bestseller": true, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Biryani",
+        "items": [
+          {"name": "Ammi's Special Chicken Biryani", "price": 219, "description": "Our signature recipe passed down from Ammi — authentic home-style biryani.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Hyderabadi Mutton Biryani", "price": 319, "description": "Tender mutton slow-cooked in traditional Hyderabadi style.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Veg Dum Biryani", "price": 179, "description": "Mixed vegetables in aromatic dum biryani.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Egg Biryani", "price": 189, "description": "Fragrant biryani with boiled eggs.", "has_photo": true, "is_bestseller": false, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Combo Packs",
+        "items": [
+          {"name": "Couple Pack", "price": 399, "description": "2 chicken biryanis + 2 drinks + raita.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Party Pack (Serves 5)", "price": 999, "description": "3 biryanis + 2 starters + raita + drinks.", "has_photo": true, "is_bestseller": false, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Starters",
+        "items": [
+          {"name": "Chicken Lollipop", "price": 199, "description": "Crispy chicken lollipops with spicy sauce.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Chicken 65", "price": 209, "description": "Spicy fried chicken with curry leaves.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Paneer Tikka", "price": 189, "description": "Tandoor-grilled cottage cheese.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Breads",
+        "items": [
+          {"name": "Naan", "price": 39, "description": "Freshly baked naan.", "has_photo": false, "is_bestseller": false, "is_veg": true},
+          {"name": "Butter Naan", "price": 49, "description": "Naan with a butter glaze.", "has_photo": false, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Beverages",
+        "items": [
+          {"name": "Masala Chaas", "price": 39, "description": "Spiced buttermilk.", "has_photo": false, "is_bestseller": false, "is_veg": true},
+          {"name": "Soft Drink", "price": 49, "description": "300ml can.", "has_photo": false, "is_bestseller": false, "is_veg": true}
+        ]
+      }
+    ]
+  },
+  "comp_009": {
+    "restaurant": "Mani's Dum Biryani",
+    "categories": [
+      {
+        "name": "Bestsellers",
+        "items": [
+          {"name": "Mani's Special Dum Chicken Biryani", "price": 199, "description": "Our most loved biryani — slow-cooked for 2 hours with hand-ground masala.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Family Biryani Bucket (Serves 4)", "price": 699, "description": "Extra large biryani pot for the whole family.", "has_photo": true, "is_bestseller": true, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Biryani",
+        "items": [
+          {"name": "Chicken Dum Biryani", "price": 199, "description": "Authentic dum biryani with aromatic spices and tender chicken.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Mutton Dum Biryani", "price": 299, "description": "Premium mutton pieces marinated overnight.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Veg Dum Biryani", "price": 159, "description": "Garden-fresh vegetables in fragrant dum biryani.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Egg Dum Biryani", "price": 179, "description": "Biryani with boiled eggs and aromatic spices.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Prawn Biryani", "price": 349, "description": "Fresh prawns cooked in biryani masala.", "has_photo": true, "is_bestseller": false, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Budget Meals (Under ₹150)",
+        "items": [
+          {"name": "Mini Dum Biryani", "price": 99, "description": "Small portion of our signature biryani. Great for a light meal.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Curd Rice", "price": 79, "description": "South Indian comfort food.", "has_photo": true, "is_bestseller": false, "is_veg": true},
+          {"name": "Veg Pulao", "price": 119, "description": "Mildly spiced vegetable pulao.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Combos",
+        "items": [
+          {"name": "Biryani + Kebab Combo", "price": 299, "description": "Any biryani + 4pc chicken kebab + raita.", "has_photo": true, "is_bestseller": true, "is_veg": false},
+          {"name": "Lunch Box Special", "price": 139, "description": "Mini biryani + papad + raita + pickle.", "has_photo": true, "is_bestseller": false, "is_veg": false}
+        ]
+      },
+      {
+        "name": "Starters",
+        "items": [
+          {"name": "Chicken Kebab (8 pcs)", "price": 199, "description": "Juicy grilled chicken kebabs.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Chicken 65", "price": 199, "description": "Crispy spiced chicken.", "has_photo": true, "is_bestseller": false, "is_veg": false},
+          {"name": "Paneer Tikka", "price": 179, "description": "Chargrilled paneer cubes.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      },
+      {
+        "name": "Beverages & Desserts",
+        "items": [
+          {"name": "Buttermilk", "price": 29, "description": "Fresh buttermilk with cumin.", "has_photo": false, "is_bestseller": false, "is_veg": true},
+          {"name": "Phirni", "price": 69, "description": "Creamy rice pudding.", "has_photo": true, "is_bestseller": false, "is_veg": true}
+        ]
+      }
+    ]
+  }
+}

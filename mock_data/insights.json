@@ -1,0 +1,225 @@
+{
+  "market_trends": {
+    "title": "Market Intelligence — Koramangala Biryani Segment",
+    "summary": "Based on analysis of 10 restaurants in the Koramangala biryani segment, here are the key market trends affecting your restaurant.",
+    "insights": [
+      {
+        "type": "critical",
+        "icon": "🎯",
+        "title": "Combo meals are table stakes — you're missing them",
+        "detail": "80% of top-performing restaurants (4+ rating) in your area offer combo meals. Meghana Foods, Ammi's Biryani, and Mani's Dum Biryani all have dedicated combo sections. You have zero combos. Restaurants with combos see 35% higher average order value.",
+        "action": "Add 2-3 combo meals: a solo combo (biryani + drink + raita at ₹249) and a couple combo (2 biryanis + starter at ₹449)."
+      },
+      {
+        "type": "critical",
+        "icon": "💰",
+        "title": "Your pricing is 25% above area median",
+        "detail": "Your Chicken Biryani at ₹299 is the 2nd most expensive in the area. The median price is ₹239. Top-ranked Meghana Foods prices theirs at ₹239. Budget leader Mani's is at ₹199. You're losing price-sensitive customers (estimated 40% of the market).",
+        "action": "Consider a two-tier approach: Keep premium biryani at ₹299 but add a 'Classic Chicken Biryani' at ₹219 to capture the mid-market."
+      },
+      {
+        "type": "warning",
+        "icon": "📦",
+        "title": "No budget segment — missing the ₹99-₹149 opportunity",
+        "detail": "3 of 5 top competitors have a budget/value section under ₹150. Mani's 'Mini Dum Biryani' at ₹99 is their #1 bestseller. Ammi's 'Student Special' at ₹149 drives high volume. This price tier captures lunch orders and students — the highest-frequency segment.",
+        "action": "Add a 'Value Meals' section with a Mini Biryani at ₹129 and a Lunch Box at ₹149."
+      },
+      {
+        "type": "opportunity",
+        "icon": "📈",
+        "title": "Trending: Family/bulk packs are growing fast",
+        "detail": "Family packs (serves 4-5) appear on 4 competitor menus and are marked as bestsellers on 2. The ₹699-999 range fills a gap for weekend/party orders. These have 3x the order value of individual items.",
+        "action": "Add a 'Family Feast' at ₹899 (2 biryanis + starter + breads + raita)."
+      },
+      {
+        "type": "opportunity",
+        "icon": "🌿",
+        "title": "Veg options are underserved in your menu",
+        "detail": "You have 3 veg items (23% of menu). Top competitors average 35% veg items. Meghana offers veg versions across all categories. The veg customer segment is large and loyal — they can't order from you if you don't have enough options.",
+        "action": "Add Paneer Biryani (₹219), Mushroom Biryani (₹209), and expand your veg starters."
+      }
+    ]
+  },
+  "listing_optimization": {
+    "title": "Listing Optimization Report",
+    "overall_score": 38,
+    "max_score": 100,
+    "categories": [
+      {
+        "name": "Menu Completeness",
+        "score": 30,
+        "max": 100,
+        "detail": "12 items across 4 categories. Top competitor (Meghana) has 47 items across 8 categories. You're missing: Combos, Beverages, Desserts, Budget section.",
+        "recommendation": "Add at least 8-10 more items. Target 25+ items across 6+ categories."
+      },
+      {
+        "name": "Photo Coverage",
+        "score": 25,
+        "max": 100,
+        "detail": "Only 3 of 12 items (25%) have photos. Top competitors average 90% photo coverage. Items with photos get 2.5x more orders.",
+        "recommendation": "Add photos to ALL items. Start with your top-selling items. Use natural lighting, close-up shots, colorful garnishes."
+      },
+      {
+        "name": "Item Descriptions",
+        "score": 0,
+        "max": 100,
+        "detail": "None of your 12 items have descriptions. Meghana has descriptions averaging 15 words per item. Descriptions help customers choose and improve search visibility.",
+        "recommendation": "Add descriptions to every item. Include: cooking style, key ingredients, spice level, serving size. Example: 'Chicken Biryani' → 'Slow-cooked Hyderabadi dum biryani with tender chicken, aromatic basmati rice, and house-special masala. Served with raita and mirchi ka salan.'"
+      },
+      {
+        "name": "Item Naming",
+        "score": 35,
+        "max": 100,
+        "detail": "Your names are generic ('Chicken Biryani', 'Dal Fry'). Top competitors use descriptive, branded names ('Meghana Special Chicken Dum Biryani', 'Ammi's Special Chicken Biryani', 'Mani's Special Dum Chicken Biryani').",
+        "recommendation": "Brand your signatures: 'Spice Kitchen's Smoky Chicken Dum Biryani'. Add style descriptors: 'Hyderabadi', 'Dum', 'Hand-ground masala'."
+      },
+      {
+        "name": "Pricing Strategy",
+        "score": 40,
+        "max": 100,
+        "detail": "No price anchoring. No value tiers. No combos. Your cheapest item is Roti at ₹35, cheapest main is Veg Biryani at ₹199. Competitors offer mains from ₹99.",
+        "recommendation": "Add a ₹99-129 entry point. Use combos to increase average order value while offering apparent discounts."
+      },
+      {
+        "name": "Offers & Promotions",
+        "score": 0,
+        "max": 100,
+        "detail": "You have zero offers. 7 of 10 competitors run at least one offer. Most common: '20% off first order', 'Free delivery above ₹199'.",
+        "recommendation": "Start with a '15% off up to ₹75' offer and 'Free delivery above ₹299'."
+      },
+      {
+        "name": "Bestseller Tags",
+        "score": 0,
+        "max": 100,
+        "detail": "No items are marked as bestsellers. Competitors highlight 3-5 bestsellers to guide new customers and build trust.",
+        "recommendation": "Mark your top 3 selling items as bestsellers. This creates social proof."
+      }
+    ]
+  },
+  "menu_comparison": {
+    "partner": "Spice Kitchen",
+    "competitor": "Meghana Foods",
+    "comparison_points": [
+      {"aspect": "Total Items", "partner_value": "12", "competitor_value": "47", "verdict": "4x fewer items limits customer choice"},
+      {"aspect": "Categories", "partner_value": "4", "competitor_value": "8", "verdict": "Missing: Combos, Beverages, Desserts, Bestsellers"},
+      {"aspect": "Photo Coverage", "partner_value": "25%", "competitor_value": "93%", "verdict": "Photos drive 2.5x more orders"},
+      {"aspect": "Descriptions", "partner_value": "0%", "competitor_value": "100%", "verdict": "Descriptions improve search ranking"},
+      {"aspect": "Chicken Biryani Price", "partner_value": "₹299", "competitor_value": "₹239", "verdict": "25% premium without brand justification"},
+      {"aspect": "Cheapest Main", "partner_value": "₹159 (Dal Fry)", "competitor_value": "₹149 (Budget Lunch Box)", "verdict": "No budget entry point for biryanis"},
+      {"aspect": "Bestseller Tags", "partner_value": "0", "competitor_value": "5", "verdict": "Missing social proof"},
+      {"aspect": "Offers", "partner_value": "None", "competitor_value": "2 active", "verdict": "No incentive for first-time customers"},
+      {"aspect": "Combo Meals", "partner_value": "None", "competitor_value": "3 combos", "verdict": "Missing 35% AOV uplift opportunity"}
+    ]
+  },
+  "change_tracking": {
+    "snapshots": [
+      {
+        "date": "2026-03-01",
+        "search_rank": 12,
+        "rating": 3.6,
+        "menu_items": 10,
+        "photo_count": 2,
+        "monthly_orders": 220,
+        "avg_order_value": 310,
+        "events": []
+      },
+      {
+        "date": "2026-03-08",
+        "search_rank": 12,
+        "rating": 3.6,
+        "menu_items": 10,
+        "photo_count": 2,
+        "monthly_orders": 215,
+        "avg_order_value": 305,
+        "events": [
+          {"action": "No changes made", "impact": "Stagnant ranking"}
+        ]
+      },
+      {
+        "date": "2026-03-15",
+        "search_rank": 10,
+        "rating": 3.7,
+        "menu_items": 12,
+        "photo_count": 3,
+        "monthly_orders": 260,
+        "avg_order_value": 315,
+        "events": [
+          {"action": "Added 2 new menu items (Butter Chicken, Dal Fry)", "impact": "+18% weekly orders"},
+          {"action": "Added photo for Chicken Biryani", "impact": "Search rank improved from #12 to #10"}
+        ]
+      },
+      {
+        "date": "2026-03-22",
+        "search_rank": 8,
+        "rating": 3.8,
+        "menu_items": 12,
+        "photo_count": 3,
+        "monthly_orders": 290,
+        "avg_order_value": 320,
+        "events": [
+          {"action": "Activated '15% off' offer", "impact": "+12% new customer orders"},
+          {"action": "Rating improved 3.7→3.8", "impact": "Search rank #10→#8"}
+        ]
+      },
+      {
+        "date": "2026-03-29",
+        "search_rank": 8,
+        "rating": 3.8,
+        "menu_items": 12,
+        "photo_count": 3,
+        "monthly_orders": 310,
+        "avg_order_value": 318,
+        "events": [
+          {"action": "Steady state — offer running", "impact": "Orders stabilizing at higher level"}
+        ]
+      },
+      {
+        "date": "2026-04-05",
+        "search_rank": 6,
+        "rating": 3.9,
+        "menu_items": 15,
+        "photo_count": 8,
+        "monthly_orders": 380,
+        "avg_order_value": 345,
+        "events": [
+          {"action": "Added 3 combo meals", "impact": "AOV jumped ₹318→₹345 (+8.5%)"},
+          {"action": "Added 5 more photos", "impact": "Photo coverage 25%→53%, rank #8→#6"},
+          {"action": "Added item descriptions to 8 items", "impact": "Search visibility improving"}
+        ]
+      },
+      {
+        "date": "2026-04-12",
+        "search_rank": 5,
+        "rating": 3.9,
+        "menu_items": 18,
+        "photo_count": 14,
+        "monthly_orders": 420,
+        "avg_order_value": 358,
+        "events": [
+          {"action": "Added Budget Meals section (₹99-149)", "impact": "+22% lunch orders"},
+          {"action": "Photo coverage now 78%", "impact": "Approaching competitor benchmark"}
+        ]
+      },
+      {
+        "date": "2026-04-19",
+        "search_rank": 4,
+        "rating": 4.0,
+        "menu_items": 20,
+        "photo_count": 18,
+        "monthly_orders": 480,
+        "avg_order_value": 362,
+        "events": [
+          {"action": "Hit 4.0 rating milestone", "impact": "Unlocked 'Popular' badge, rank #5→#4"},
+          {"action": "Added veg options (Paneer Biryani, Mushroom starter)", "impact": "+15% veg orders"}
+        ]
+      }
+    ],
+    "total_improvement": {
+      "search_rank": {"from": 12, "to": 4, "change": "+8 positions"},
+      "monthly_orders": {"from": 220, "to": 480, "change": "+118%"},
+      "avg_order_value": {"from": 310, "to": 362, "change": "+16.8%"},
+      "rating": {"from": 3.6, "to": 4.0, "change": "+0.4"},
+      "estimated_monthly_revenue": {"from": 68200, "to": 173760, "change": "+155%"}
+    }
+  }
+}
